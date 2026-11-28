@@ -1,5 +1,52 @@
-Page 7: Works Cited
+Works Cited
 
-- [ ] *THINK* by Boss — full formal citation (no link)
-- [ ] Ferguson sources — grouped by page/section, with links
-- [ ] Any other sources — grouped by section
+← Back to Home
+
+Course Textbook
+
+Boss, Judith A. THINK: Critical Thinking and Logic Skills for Everyday Life. 2024 release, McGraw Hill, 2024.
+
+Ferguson's Career Guidance Center
+
+Used on The Job page. Sections cited: Overview, Industry Outlook.
+
+"Cybersecurity." Ferguson's Career Guidance Center, Infobase, 2026, [PASTE RECORD URL FROM "CITE" BUTTON]. Accessed 28 Nov. 2026.
+
+Other Sources by Page
+Concept 1: Analytical Research Skills
+
+ISC2. "ISC2 Research: Organizations Must Amend Early-Career Hiring Practices." ISC2, June 2025, www.isc2.org/insights/2025/06/isc2-research-organizations-must-amend-early-career-hiring-practices.
+
+ISC2. 2025 ISC2 Cybersecurity Workforce Study. Dec. 2025, www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study.
+
+Lemos, Robert. "Has the Cybersecurity Workforce Peaked?" Dark Reading, [DATE], www.darkreading.com/vulnerabilities-threats/cybersecurity-workforce-peaked.
+
+Morgan, Steve. "Cybersecurity Jobs Report: 3.5 Million Unfilled Positions in 2025." Cybercrime Magazine, 14 Apr. 2025, cybersecurityventures.com/jobs.
+
+Concept 2: Emotive Language & Manipulation
+
+Barracuda. "Cybersecurity Threat Advisory: Cyberattacks on MGM Resorts." Barracuda Blog, 21 Sept. 2023, blog.barracuda.com/2023/09/21/cybersecurity-threat-advisory-cyberattacks-MGM-Resorts.
+
+Braithwaite, Sarah. "ALPHV: Hackers Reveal Details of MGM Cyber Attack." University of Hawaiʻi–West Oʻahu, 2 Nov. 2023, westoahu.hawaii.edu/cyber/global-weekly-exec-summary/alphv-hackers-reveal-details-of-mgm-cyber-attack.
+
+Cybersecurity and Infrastructure Security Agency, et al. Phishing Guidance: Stopping the Attack Cycle at Phase One. Oct. 2023, www.cisa.gov/resources-tools/resources/phishing-guidance-stopping-attack-cycle-phase-one.
+
+[HEADLINE — copy from article]. NBC News, Sept. 2023, www.nbcnews.com/tech/security/mgm-las-vegas-hackers-scattered-spider-rcna105238.
+
+Puig, Alvaro. "Scammers Hide Harmful Links in QR Codes to Steal Your Information." Federal Trade Commission Consumer Advice, 6 Dec. 2023, consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information.
+
+Concept 3: Questionable Cause
+
+CompTIA. "Use a Troubleshooting Methodology for More Efficient IT Support." CompTIA, www.comptia.org/en-em/blog/use-a-troubleshooting-methodology-for-more-efficient-it-support. Accessed 28 Nov. 2026.
+
+"Explaining the Largest IT Outage in History and What's Next." TechTarget, 2024, www.techtarget.com/whatis/feature/Explaining-the-largest-IT-outage-in-history-and-whats-next.
+
+Weston, David. "Helping Our Customers through the CrowdStrike Outage." Official Microsoft Blog, 20 July 2024, blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage.
+
+The Job: Daily Tasks & Challenges
+
+National Initiative for Cybersecurity Education. Employer Project. National Institute of Standards and Technology, www.nist.gov/document/employer-project-mtm508compliantpdf. Accessed 28 Nov. 2026.
+
+U.S. Bureau of Labor Statistics. "Information Security Analysts." Occupational Outlook Handbook, 27 Aug. 2026, www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm.
+
+U.S. Bureau of Labor Statistics. "Network and Computer Systems Administrators." Occupational Outlook Handbook, 27 Aug. 2026, www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm.
