@@ -1,4 +1,9 @@
-Page 1: Home
+- [The Job: Daily Tasks & Challenges](the-job.md)
+- [Concept 1: Analytical Research](analytical-research.md)
+- [Concept 2: Emotive Language & Manipulation](emotive-language.md)
+- [Concept 3: Questionable Cause](questionable-cause.md)
+- [Conclusion](conclusion.md)
+- [Works Cited](works-cited.md)
 
 - [ ] My definition of critical thinking (in my own words):
 - [ ] Why critical thinking matters in general:
