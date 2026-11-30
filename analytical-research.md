@@ -1,3 +1,8 @@
+
+**[Home](./) · [The Job](the-job.md) · [Analytical Research](analytical-research.md) · [Emotive Language](emotive-language.md) · [Questionable Cause](questionable-cause.md) · [Conclusion](conclusion.md) · [Works Cited](works-cited.md)**
+
+---
+
 # Concept 1: Analytical Research
 
 ## What Boss Says
@@ -48,7 +53,7 @@ Doing the research tells a different story:
 - **The "shortage" story is changing.** In 2025, ISC2 stopped publishing a workforce gap estimate at all, because respondents said a lack of skills mattered more than a lack of people (ISC2, *2025 Cybersecurity Workforce Study*).
 - **Experience is what gets you hired.** 90% of hiring managers said they would consider candidates with only prior IT work experience (ISC2, "Organizations Must Amend").
 
-The takeaway: the jobs are real, but most of them are for experienced people. Most newcomers start in general IT roles like help desk and work their way in.
+The takeaway: the jobs are real, but most of them are for experienced people. Most newcomers start in general IT roles like help desk and work their way in. (For more on entry-level reality, see [The Job](the-job.md).)
 
 ### My Decision
 
@@ -58,4 +63,18 @@ That's exactly what I did. Instead of taking the "millions of jobs" claim at fac
 
 ---
 
-[← Back to Home](./)
+## Sources
+
+Boss, Judith A. *THINK: Critical Thinking and Logic Skills for Everyday Life*. 2024 release, McGraw Hill, 2024.
+
+ISC2. "ISC2 Research: Organizations Must Amend Early-Career Hiring Practices." *ISC2*, June 2025, [www.isc2.org/insights/2025/06/isc2-research-organizations-must-amend-early-career-hiring-practices](https://www.isc2.org/insights/2025/06/isc2-research-organizations-must-amend-early-career-hiring-practices).
+
+ISC2. *2025 ISC2 Cybersecurity Workforce Study*. Dec. 2025, [www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study](https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study).
+
+Lemos, Robert. "Has the Cybersecurity Workforce Peaked?" *Dark Reading*, [DATE], [www.darkreading.com/vulnerabilities-threats/cybersecurity-workforce-peaked](https://www.darkreading.com/vulnerabilities-threats/cybersecurity-workforce-peaked).
+
+Morgan, Steve. "Cybersecurity Jobs Report: 3.5 Million Unfilled Positions in 2025." *Cybercrime Magazine*, 14 Apr. 2025, [cybersecurityventures.com/jobs](https://cybersecurityventures.com/jobs/).
+
+---
+
+[← Previous: The Job](the-job.md) · [Next: Concept 2: Emotive Language & Manipulation →](emotive-language.md)
