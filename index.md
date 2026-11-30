@@ -1,3 +1,8 @@
+
+**[Home](./) · [The Job](the-job.md) · [Analytical Research](analytical-research.md) · [Emotive Language](emotive-language.md) · [Questionable Cause](questionable-cause.md) · [Conclusion](conclusion.md) · [Works Cited](works-cited.md)**
+
+---
+
 ## What Is Critical Thinking?
 
 **Critical thinking** is the process of examining ideas and concepts with a deliberate, applied method in order to form a well-informed and authentic opinion on anything the thinker encounters.
@@ -18,9 +23,9 @@ With that much capital to protect, and so much money to be made by cybercriminal
 
 To help anyone curious about a career in cybersecurity, I have identified three critical thinking concepts I consider crucial to the field:
 
-- Concept 1: Analytical Research
-- Concept 2: Emotive Language & Manipulation
-- Concept 3: Questionable Cause
+- [Concept 1: Analytical Research](analytical-research.md)
+- [Concept 2: Emotive Language & Manipulation](emotive-language.md)
+- [Concept 3: Questionable Cause](questionable-cause.md)
 
 ## My Path
 
@@ -28,9 +33,30 @@ My path is a little different from most of my peers'. I don't plan to work in a 
 
 ## Explore the Site
 
-- [The Job: Daily Tasks & Challenges](the-job.md): *preview here*
-- [Concept 1: Analytical Research](analytical-research.md): *preview here*
-- [Concept 2: Emotive Language & Manipulation](emotive-language.md): *preview here*
-- [Concept 3: Questionable Cause](questionable-cause.md): *preview here*
-- [Conclusion](conclusion.md)
-- [Works Cited](works-cited.md)
+### [The Job: Daily Tasks & Challenges](the-job.md)
+
+What cybersecurity and systems administration work actually looks like day to day, the biggest challenges in the field, and the hidden realities newcomers don't expect: odd hours, constant studying, burnout, and the fact that not every IT job is growing.
+
+### [Concept 1: Analytical Research](analytical-research.md)
+
+"Millions of unfilled cyber jobs" is one of the most repeated claims in the field. This page digs into the data behind it and shows how researching the claim shaped my own career path.
+
+### [Concept 2: Emotive Language & Manipulation](emotive-language.md)
+
+Attackers use urgency, sympathy, and authority to cover for the proof they don't have. This page breaks down the 2023 MGM Resorts breach, which started with a ten-minute call to the help desk, plus phishing emails and QR code scams.
+
+### [Concept 3: Questionable Cause](questionable-cause.md)
+
+"It broke after the update" feels like an obvious diagnosis, but timing isn't evidence. This page walks through how to troubleshoot without jumping to conclusions, and looks at the CrowdStrike outage, when the update really was the cause.
+
+### [Conclusion](conclusion.md)
+
+Is critical thinking necessary to succeed in cyber? The short answer, and the three concepts in one line each.
+
+### [Works Cited](works-cited.md)
+
+Every source used on this site, organized by page.
+
+---
+
+[Next: The Job →](the-job.md)
