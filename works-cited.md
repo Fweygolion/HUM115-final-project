@@ -11,9 +11,7 @@ Boss, Judith A. *THINK: Critical Thinking and Logic Skills for Everyday Life*. 2
 
 ## Ferguson's Career Guidance Center
 
-*Used on [The Job](the-job.md) page. Sections cited: Overview, Industry Outlook.*
-
-"Cybersecurity." *Ferguson's Career Guidance Center*, Infobase, 2026, [PASTE RECORD URL FROM "CITE" BUTTON]. Accessed 28 Nov. 2026.
+"Cybersecurity." Facts On File, 2026. <i>Ferguson's Career Guidance Center</i>,  https://fcg-infobase-com.proxy065.nclive.org/recordurl/1312919?aid=96183. 
 
 ## Other Sources by Page
 
