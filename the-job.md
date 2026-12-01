@@ -86,7 +86,7 @@ That doesn't mean the job disappears. BLS still projects about 13,400 openings p
 
 ## Sources
 
-Ferguson's Career Guidance Center. (n.d.). *Cybersecurity* [Industry profile]. Infobase. Retrieved November 28, 2026, from [PASTE RECORD URL FROM "CITE" BUTTON]
+"Cybersecurity." Facts On File, 2026. <i>Ferguson's Career Guidance Center</i>,  https://fcg-infobase-com.proxy065.nclive.org/recordurl/1312919?aid=96183. 
 
 National Initiative for Cybersecurity Education. (n.d.). *Employer project* [Report]. National Institute of Standards and Technology. [https://www.nist.gov/document/employer-project-mtm508compliantpdf](https://www.nist.gov/document/employer-project-mtm508compliantpdf)
 
