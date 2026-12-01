@@ -41,7 +41,7 @@ Braithwaite, Sarah. "ALPHV: Hackers Reveal Details of MGM Cyber Attack." *Univer
 
 Cybersecurity and Infrastructure Security Agency, et al. *Phishing Guidance: Stopping the Attack Cycle at Phase One*. Oct. 2023, [www.cisa.gov/resources-tools/resources/phishing-guidance-stopping-attack-cycle-phase-one](https://www.cisa.gov/resources-tools/resources/phishing-guidance-stopping-attack-cycle-phase-one).
 
-"[HEADLINE — copy from article]." *NBC News*, Sept. 2023, [www.nbcnews.com/tech/security/mgm-las-vegas-hackers-scattered-spider-rcna105238](https://www.nbcnews.com/tech/security/mgm-las-vegas-hackers-scattered-spider-rcna105238).
+"Hackers tied to Las Vegas attacks known for sweet-talking their way into company systems" *NBC News*, Sept. 2023, [www.nbcnews.com/tech/security/mgm-las-vegas-hackers-scattered-spider-rcna105238](https://www.nbcnews.com/tech/security/mgm-las-vegas-hackers-scattered-spider-rcna105238).
 
 Puig, Alvaro. "Scammers Hide Harmful Links in QR Codes to Steal Your Information." *Federal Trade Commission Consumer Advice*, 6 Dec. 2023, [consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information](https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information).
 
