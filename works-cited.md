@@ -29,7 +29,7 @@ ISC2. "ISC2 Research: Organizations Must Amend Early-Career Hiring Practices." *
 
 ISC2. *2025 ISC2 Cybersecurity Workforce Study*. Dec. 2025, [www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study](https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study).
 
-Lemos, Robert. "Has the Cybersecurity Workforce Peaked?" *Dark Reading*, [DATE], [www.darkreading.com/vulnerabilities-threats/cybersecurity-workforce-peaked](https://www.darkreading.com/vulnerabilities-threats/cybersecurity-workforce-peaked).
+Lemos, Robert. "Has the Cybersecurity Workforce Peaked?" *Dark Reading*, November 7, 2024, [www.darkreading.com/vulnerabilities-threats/cybersecurity-workforce-peaked](https://www.darkreading.com/vulnerabilities-threats/cybersecurity-workforce-peaked).
 
 Morgan, Steve. "Cybersecurity Jobs Report: 3.5 Million Unfilled Positions in 2025." *Cybercrime Magazine*, 14 Apr. 2025, [cybersecurityventures.com/jobs](https://cybersecurityventures.com/jobs/).
 
